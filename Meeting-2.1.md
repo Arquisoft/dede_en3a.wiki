@@ -1,4 +1,4 @@
-**Date**: 12/02/2022
+**Date**: 12/02/2022 (From 11:00 to 13:45)
 
 **Participants**: Martín Beltrán Díaz UO276244, Pelayo González García UO276559, Carlos Garriga Suárez UO276903, Pablo García Fernández UO276824, Josué Fernández Argüelles UO277912.
 
